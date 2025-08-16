@@ -1,0 +1,15 @@
+[package]
+name = "touring_escrow"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x13ce2583d242a27f3d7c243aecbdaf3af7f7a1d7331bc52d22471149781884c3"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
